@@ -9,11 +9,8 @@ Requires PHP 8.3+ and Laravel 12 or 13.
 ## Install
 
 ```bash
-composer config repositories.laravel-sendit vcs https://github.com/medab123/laravel-sendit
 composer require medox/laravel-sendit
 ```
-
-The first line is needed because the package is installed from GitHub, not Packagist.
 
 Create your keys in Sendit under **Modifier mon profil → Intégration API**, then add them to `.env`:
 
